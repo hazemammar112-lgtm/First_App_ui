@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:frist_app_ui/screens/home_page.dart';
+import 'package:frist_app_ui/screens/BootomNavigatobar.dart';
 // import 'package:frist_app_ui/screens/Login_bage.dart';
 
-void main(){
+void main() {
   runApp(const MyApp());
-
 }
 
 class MyApp extends StatelessWidget {
@@ -12,9 +11,6 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      home:HomePage()
-
-    );
+    return const MaterialApp(home: Bootomnavigatobar());
   }
 }

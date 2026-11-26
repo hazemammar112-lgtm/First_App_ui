@@ -18,6 +18,20 @@ A Flutter application showcasing my UI development skills using Flutter.
   <img src="screenshots/Groceries.jpeg" width="300" alt="Groceries Section" />
 </p>
 
+<p align="center">
+  <img src="screenshots/NAT_NONE.jpg" width="300" alt="Navigation None" />
+  <img src="screenshots/NAV_ACCOUNT.jpg" width="300" alt="Navigation Account" />
+</p>
+
+<p align="center">
+  <img src="screenshots/NAV_CART.jpg" width="300" alt="Navigation Cart" />
+  <img src="screenshots/NAV_FAVORITE.jpg" width="300" alt="Navigation Favorite" />
+</p>
+
+<p align="center">
+  <img src="screenshots/NAV_HOME.jpg" width="300" alt="Navigation Home" />
+</p>
+
 ## 🛠 Built With
 
 - Flutter
