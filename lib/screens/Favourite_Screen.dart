@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:frist_app_ui/widgets/CheckoutRow.dart';
 import 'package:frist_app_ui/widgets/Favourite_card.dart';
 import 'package:frist_app_ui/widgets/cart_model.dart';
 import 'package:frist_app_ui/widgets/showBottomsheet.dart';
