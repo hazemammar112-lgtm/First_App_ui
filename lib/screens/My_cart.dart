@@ -1,7 +1,5 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:frist_app_ui/widgets/Cart_Item.dart';
-import 'package:frist_app_ui/widgets/Counter_logic.dart';
 import 'package:frist_app_ui/widgets/OrderFailedDialog.dart';
 import 'package:frist_app_ui/widgets/cart_model.dart';
 
