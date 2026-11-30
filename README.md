@@ -16,6 +16,17 @@ A Flutter application showcasing my UI development skills using Flutter.
 
 <p align="center">
   <img src="screenshots/Groceries.jpeg" width="300" alt="Groceries Section" />
+  <img src="screenshots/FavoriteScrean.jpeg" width="300" alt="Favorite Screen" />
+</p>
+
+<p align="center">
+  <img src="screenshots/CartScrean.jpeg" width="300" alt="Cart Screen" />
+  <img src="screenshots/MycartScreen.jpeg" width="300" alt="My Cart Screen" />
+</p>
+
+<p align="center">
+  <img src="screenshots/Checkout.jpeg" width="300" alt="Checkout" />
+  <img src="screenshots/OrderFieldDialog.jpeg" width="300" alt="Order Failed Dialog" />
 </p>
 
 <p align="center">
