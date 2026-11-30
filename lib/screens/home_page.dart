@@ -19,14 +19,16 @@ class HomePage extends StatelessWidget {
                 SizedBox(height: 40),
                 GestureDetector(
                   onTap: () {
-                     Navigator.push(
-      context,
-      MaterialPageRoute(builder: (context) => const LoginPage()),
-    );
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const LoginPage(),
+                      ),
+                    );
                   },
-                
-                
-                child: Image.asset("assets/Group.png", width: 30)),
+
+                  child: Image.asset("assets/Group.png", width: 30),
+                ),
                 SizedBox(height: 10),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -72,21 +74,20 @@ class HomePage extends StatelessWidget {
                 SizedBox(height: 20),
 
                 ProductList(
-                  imageinList: Image.asset("assets/Apple.png", height: 90),
                 ),
                 SizedBox(height: 20),
                 SectionHeader(text: "Best Selling"),
                 SizedBox(height: 20),
-                ProductList(imageinList: Image.asset("assets/vegetable.png",  height: 90,
-                  ),
+                ProductList(
                 ),
                 SizedBox(height: 20),
                 SectionHeader(text: "Groceries"),
                 SizedBox(height: 20),
                 CategoryList(),
-                 SizedBox(height: 20),
-                 ProductList(
-                  imageinList: Image.asset("assets/beaf.png", height: 90),
+                SizedBox(height: 20),
+                ProductList(
+                  
+                  
                 ),
               ],
             ),
@@ -96,4 +97,3 @@ class HomePage extends StatelessWidget {
     );
   }
 }
-

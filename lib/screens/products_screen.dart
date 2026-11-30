@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:frist_app_ui/widgets/cart_model.dart';
 import 'package:frist_app_ui/widgets/product_card.dart';
 
 class ProductsScreen extends StatelessWidget {
@@ -14,7 +15,7 @@ class ProductsScreen extends StatelessWidget {
             Expanded(
               child: GridView.builder(
                 padding: EdgeInsets.all(16),
-                itemCount: 10,
+                itemCount: Items.length,
                 gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                   crossAxisCount: 2,
                   crossAxisSpacing: 16,
@@ -22,11 +23,12 @@ class ProductsScreen extends StatelessWidget {
                   childAspectRatio: 0.75,
                 ),
                 itemBuilder: (context, index) {
+                  final item = Items[index];
                   return ProductCard(
-                    text: "Apple",
-                    kg: "1Kg , price",
-                    price: "\$44.9",
-                    image: Image.asset("assets/Apple.png"),
+                    text: item.name,
+                    kg: item.weight,
+                    price: "\$${item.price}",
+                    image: Expanded(child: Image.asset(item.image, )),
                   );
                 },
               ),

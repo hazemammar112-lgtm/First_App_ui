@@ -20,6 +20,8 @@ class Category_Item extends StatelessWidget {
           Spacer(),
           Icon(Icons.chevron_right),
           SizedBox(height: 10),
+          
+
         ],
       ),
     );
