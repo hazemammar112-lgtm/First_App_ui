@@ -1,14 +1,10 @@
-import 'dart:ffi';
 
 import 'package:flutter/material.dart';
 import 'package:frist_app_ui/screens/Favourite_Screen.dart';
 import 'package:frist_app_ui/screens/Home_page.dart';
 import 'package:frist_app_ui/screens/My_cart.dart';
 import 'package:frist_app_ui/screens/account_screen.dart';
-import 'package:frist_app_ui/screens/login_page.dart';
 import 'package:frist_app_ui/screens/products_screen.dart';
-import 'package:frist_app_ui/screens/signup_page.dart';
-import 'package:frist_app_ui/widgets/cart_model.dart';
 
 class Bootomnavigatobar extends StatefulWidget {
   const Bootomnavigatobar({super.key});

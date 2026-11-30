@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:frist_app_ui/screens/BootomNavigatobar.dart';
-import 'package:frist_app_ui/screens/signup_page.dart';
 import 'package:frist_app_ui/widgets/text_label.dart';
 import 'package:frist_app_ui/widgets/input_email.dart';
 
