@@ -5,6 +5,20 @@ A Flutter application showcasing my UI development skills using Flutter.
 ##  Screenshots
 
 <p align="center">
+  <img src="screenshots/Necter.jpeg" width="300" alt="Splash Screen" />
+  <img src="screenshots/Welcome.jpeg" width="300" alt="Welcome Screen" />
+</p>
+
+<p align="center">
+  <img src="screenshots/homescrean.jpeg" width="300" alt="Home Screen" />
+  <img src="screenshots/findScrens.jpeg" width="300" alt="Find Products Screen" />
+</p>
+
+<p align="center">
+  <img src="screenshots/Filtering.jpeg" width="300" alt="Filters Screen" />
+</p>
+
+<p align="center">
   <img src="screenshots/Home_bage.jpeg" width="300" alt="Home Page" />
   <img src="screenshots/Login_page.jpeg" width="300" alt="Login Page" />
 </p>
@@ -20,7 +34,7 @@ A Flutter application showcasing my UI development skills using Flutter.
 </p>
 
 <p align="center">
-  <img src="screenshots/CartScrean.jpeg" width="300" alt="Cart Screen" />
+  <img src="screenshots/CartScreen.jpeg" width="300" alt="Cart Screen" />
   <img src="screenshots/MycartScrean.jpeg" width="300" alt="My Cart Screen" />
 </p>
 
