@@ -1,3 +1,4 @@
+import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:frist_app_ui/screens/login_page.dart';
 import 'package:frist_app_ui/widgets/category_list.dart';
@@ -6,9 +7,21 @@ import 'package:frist_app_ui/widgets/section_header.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
+  
 
   @override
   Widget build(BuildContext context) {
+    final List<String> image = [
+      "assets/banner.png",
+      "assets/banner2.png",
+     
+      "assets/banner.png",
+      "assets/banner2.png",
+      "assets/banner.png",
+      "assets/banner2.png",
+     
+    ];
+
     return Scaffold(
       body: SafeArea(
         child: SingleChildScrollView(
@@ -68,6 +81,36 @@ class HomePage extends StatelessWidget {
                   ),
                 ),
 
+                SizedBox(height: 20),
+
+
+                CarouselSlider(
+  options: CarouselOptions(height: 150,
+     
+    autoPlay: true,
+    enlargeCenterPage: true,
+    viewportFraction: 0.9,
+    aspectRatio: 2.0,
+    initialPage: 0,
+  ),
+  items: image.map((item1) {
+    return Builder(
+      builder: (BuildContext context) {
+        return Container(
+          width: MediaQuery.of(context).size.width,
+          margin: EdgeInsets.symmetric(horizontal: 4),
+          decoration: BoxDecoration(
+           image: DecorationImage(
+              image: AssetImage(item1),
+              fit: BoxFit.cover,
+            ),
+          ),
+        );
+      },
+    );
+  }).toList(),
+),
+
                 SizedBox(height: 10),
 
                 SectionHeader(text: "Exclusive Offer"),
@@ -85,10 +128,7 @@ class HomePage extends StatelessWidget {
                 SizedBox(height: 20),
                 CategoryList(),
                 SizedBox(height: 20),
-                ProductList(
-                  
-                  
-                ),
+                ProductList( ),
               ],
             ),
           ),
@@ -97,3 +137,5 @@ class HomePage extends StatelessWidget {
     );
   }
 }
+
+

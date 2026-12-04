@@ -1,9 +1,11 @@
-
 import 'package:flutter/material.dart';
 import 'package:frist_app_ui/screens/Favourite_Screen.dart';
 import 'package:frist_app_ui/screens/Home_page.dart';
 import 'package:frist_app_ui/screens/My_cart.dart';
+import 'package:frist_app_ui/screens/ProductDetailScreen.dart';
 import 'package:frist_app_ui/screens/account_screen.dart';
+import 'package:frist_app_ui/screens/exbloer.dart';
+import 'package:frist_app_ui/screens/filltering.dart';
 import 'package:frist_app_ui/screens/products_screen.dart';
 
 class Bootomnavigatobar extends StatefulWidget {
@@ -17,12 +19,10 @@ class _BootomnavigatobarState extends State<Bootomnavigatobar> {
   int currentIndex = 0;
   final List<Widget> screns = [
     HomePage(),
-    ProductsScreen(),
+    MyCart(),
     AccountScreen(),
-   FavouriteScreen(),
-    MyCart(
-     
-    ),
+    FavouriteScreen(),
+    ExploreScreen(),
   ];
 
   @override

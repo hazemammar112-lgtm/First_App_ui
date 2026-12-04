@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:frist_app_ui/screens/BootomNavigatobar.dart';
+import 'package:frist_app_ui/screens/signup_page.dart';
 import 'package:frist_app_ui/widgets/text_label.dart';
 import 'package:frist_app_ui/widgets/input_email.dart';
 
@@ -95,7 +96,12 @@ class LoginPage extends StatelessWidget {
                 children: [
                   Text("Don't have an account?"),
                   TextButton(
-                    onPressed: () {},
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => const SignupPage()),
+                      );
+                    },
                     child: Text(
                       "SignUp",
                       style: TextStyle(

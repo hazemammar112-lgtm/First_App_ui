@@ -20,7 +20,6 @@ final List<CartModel> Items = const [
   CartModel(image: "assets/mooz.png", name: "Organic Bananas", weight: "12kg, Price", price: 3.00),
   CartModel(image: "assets/Chicken.png", name: "Ginger", weight: "250gm, Price", price: 2.99),
   CartModel(image: "assets/pell_red.png", name: "Bell Pepper Red", weight: "1kg, Price", price: 4.99),
- 
    CartModel(image: "assets/Apple.png", name: "Egg Chicken Red", weight: "4pcs, Price", price: 1.99),
   CartModel(image: "assets/mooz.png", name: "Organic Bananas", weight: "12kg, Price", price: 3.00),
   CartModel(image: "assets/Chicken.png", name: "Ginger", weight: "250gm, Price", price: 2.99),
@@ -45,6 +44,9 @@ final List<CartModel> favouriteItems = const [
   CartModel(image: "assets/daitecola.png", name: "Pepsi Can", weight: "330ml, Price", price: 2.9),
   CartModel(image: "assets/sprite.png", name: "Pepsi Can", weight: "330ml, Price", price: 7.9),
 ];
+
+
+
 
 
 

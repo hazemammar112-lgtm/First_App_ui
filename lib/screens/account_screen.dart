@@ -8,6 +8,9 @@ class AccountScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
+        child: SingleChildScrollView(
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 13),
         child: Column(
           children: [
             SizedBox(height: 10),
@@ -121,6 +124,7 @@ class AccountScreen extends StatelessWidget {
           ],
         ),
       ),
-    );
+    )));
+    
   }
 }

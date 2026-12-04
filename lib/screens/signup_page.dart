@@ -145,9 +145,14 @@ class SignupPage extends StatelessWidget {
                 children: [
                   Text("Already have on account?"),
                   TextButton(
-                    onPressed: () {},
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => const LoginPage()),
+                      );
+                    },
                     child: Text(
-                      "SignUp",
+                      "Login",
                       style: TextStyle(
                         color: Color(0xff53B175),
                         fontWeight: FontWeight(600),
